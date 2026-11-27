@@ -76,7 +76,7 @@ Project Links
 
 GitHub Repository: https://github.com/divyanshipandit-code/Realtime-Tracker
 
-Live Demo: Add your verified Render URL here.
+
 
 Author
 
